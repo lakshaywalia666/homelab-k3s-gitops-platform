@@ -1,7 +1,7 @@
 {
   "name": "homelab-demo-app",
   "version": "1.0.0",
-  "description": "Demo app for Enterprise Homelab DevOps Platform",
+  "description": "Demo app for HomeLab Operations Platform",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

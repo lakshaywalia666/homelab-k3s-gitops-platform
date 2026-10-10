@@ -1,6 +1,6 @@
 # Local Docker Registry
 
-This document explains the local Docker Registry used in the Enterprise Homelab DevOps Platform.
+This document explains the local Docker Registry used in the HomeLab Operations Platform.
 
 ## Registry Details
 

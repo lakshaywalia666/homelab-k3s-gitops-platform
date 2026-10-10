@@ -1,6 +1,6 @@
 # Kubernetes Demo App Deployment
 
-This document explains how the demo app is deployed on K3s Kubernetes inside the Enterprise Homelab DevOps Platform.
+This document explains how the demo app is deployed on K3s Kubernetes inside the HomeLab Operations Platform.
 
 ## Deployment Summary
 

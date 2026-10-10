@@ -1,6 +1,6 @@
 # Kubernetes Management Scripts
 
-This document explains the Kubernetes helper scripts used in the Enterprise Homelab DevOps Platform.
+This document explains the Kubernetes helper scripts used in the HomeLab Operations Platform.
 
 ## Scripts
 

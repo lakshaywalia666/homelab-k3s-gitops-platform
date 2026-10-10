@@ -1,6 +1,6 @@
 # Homelab Monitoring
 
-This document describes the uptime monitoring setup for the Enterprise Homelab DevOps Platform.
+This document describes the uptime monitoring setup for the HomeLab Operations Platform.
 
 ## Monitoring Tool
 

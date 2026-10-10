@@ -1,6 +1,6 @@
 # Kubernetes Scaling Test
 
-This document records a manual Kubernetes scaling test for the Enterprise Homelab DevOps Platform.
+This document records a manual Kubernetes scaling test for the HomeLab Operations Platform.
 
 ## App
 

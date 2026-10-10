@@ -1,6 +1,6 @@
-# Enterprise Homelab DevOps Platform Architecture
+# HomeLab Operations Platform Architecture
 
-This document explains the architecture of the Enterprise Homelab DevOps Platform.
+This document explains the architecture of the HomeLab Operations Platform.
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # Kubernetes Checkpoint
 
-This document records the first working Kubernetes checkpoint for the Enterprise Homelab DevOps Platform.
+This document records the first working Kubernetes checkpoint for the HomeLab Operations Platform.
 
 ## Cluster
 

@@ -1,6 +1,6 @@
 # Reboot Survival Test
 
-This document proves that the Enterprise Homelab DevOps Platform services automatically recover after a server reboot.
+This document proves that the HomeLab Operations Platform services automatically recover after a server reboot.
 
 ## Test Date
 

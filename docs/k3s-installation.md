@@ -1,6 +1,6 @@
 # K3s Kubernetes Installation
 
-This document describes the K3s Kubernetes setup for the Enterprise Homelab DevOps Platform.
+This document describes the K3s Kubernetes setup for the HomeLab Operations Platform.
 
 ## Server
 

@@ -1,6 +1,6 @@
 # Argo CD Installation
 
-This document describes the Argo CD installation for the Enterprise Homelab DevOps Platform.
+This document describes the Argo CD installation for the HomeLab Operations Platform.
 
 ## Purpose
 

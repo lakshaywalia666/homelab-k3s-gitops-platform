@@ -1,6 +1,6 @@
 # Argo CD GitOps Scaling Test
 
-This document records the GitOps-based scaling test for the Enterprise Homelab DevOps Platform.
+This document records the GitOps-based scaling test for the HomeLab Operations Platform.
 
 ## Goal
 

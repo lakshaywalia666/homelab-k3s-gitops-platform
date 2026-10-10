@@ -1,6 +1,6 @@
 # Homelab Service Catalog
 
-This document tracks all services running in the Enterprise Homelab DevOps Platform.
+This document tracks all services running in the HomeLab Operations Platform.
 
 ## Server
 

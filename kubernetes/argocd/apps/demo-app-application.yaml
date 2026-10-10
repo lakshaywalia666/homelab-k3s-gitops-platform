@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/lakshaywalia666/enterprise-homelab-devops-platform.git
+    repoURL: https://github.com/lakshaywalia666/homelab-operations-platform.git
     targetRevision: main
     path: kubernetes/apps/demo-app
 
