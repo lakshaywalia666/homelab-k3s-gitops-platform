@@ -86,7 +86,7 @@ The current working flow is:
 
 GitHub repository:
 
-    enterprise-homelab-devops-platform
+    https://github.com/lakshaywalia666/homelab-k3s-gitops-platform.git
 
 Argo CD application:
 

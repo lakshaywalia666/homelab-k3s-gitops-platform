@@ -22,6 +22,20 @@ Install command:
     kubectl create namespace argocd
     kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 
+## GitHub Repository Access
+
+In Argo CD, open **Settings → Repositories** and connect to
+`https://github.com/lakshaywalia666/homelab-k3s-gitops-platform.git` over HTTPS.
+Use your GitHub username and a token with read access to the repository contents.
+Once the repository connection is successful, apply the Application manifest from
+the repository root.
+
+```bash
+kubectl apply -f kubernetes/argocd/apps/demo-app-application.yaml
+```
+
+See [Argo CD private repository authentication](https://argo-cd.readthedocs.io/en/stable/user-guide/private-repositories/).
+
 ## Argo CD Pods
 
 Check pods:

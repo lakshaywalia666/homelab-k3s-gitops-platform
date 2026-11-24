@@ -434,7 +434,7 @@ Argo CD is used to manage the Kubernetes demo app from GitHub.
 |---|---|
 | Argo CD URL | https://192.168.1.18:30443 |
 | Argo CD App | homelab-demo-app |
-| Git Repo | enterprise-homelab-devops-platform |
+| Git Repo | [homelab-k3s-gitops-platform](https://github.com/lakshaywalia666/homelab-k3s-gitops-platform) |
 | Git Path | kubernetes/apps/demo-app |
 | Target Namespace | homelab-apps |
 | Status | Synced and Healthy |
